@@ -13,15 +13,15 @@
 
 - Skill test taken : Python (Basic)
 
-- Certificate : Earned 26 November 2026 (ID: 200E9559EB2C) | [View certificate](./Portfolio/HackerRank_Python_Basic.pdf)
+- Certificate : Earned 26 November 2026 (ID: 200E9559EB2C) | [View certificate](./Portfolio/HackerRank_Python_Basic.pdf) | [Verify online](https://www.hackerrank.com/certificates/200e9559eb2c)
 
 ## LeetCode
 
-- Profile URL : To be added
+- Profile URL : https://leetcode.com/u/soumy-bit/
 
 - Easy attempted : 2 (Two Sum, Palindrome Number)
 
-- Easy solved : Not yet recorded
+- Easy solved : 2
 
 - Medium attempted : 0
 
@@ -31,7 +31,7 @@
 
 - Current track : Responsive Web Design
 
-- Steps completed : 25 / approx. 300 hours for full certification
+- Steps completed : 26 HTML and 10 CSS ([screenshots](./Portfolio/Lab4_Evidence/4.4_coding_platforms.pdf))
 
 ---
 
