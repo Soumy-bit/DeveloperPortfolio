@@ -7,3 +7,5 @@
 | [organize_files.sh](./organize_files.sh) | Groups files by extension (preview unless `--apply` is added) | `bash ShellScripts/organize_files.sh <folder>` |
 
 Run the commands from the repository root.
+
+Status: **Completed**. [Screenshot of all three scripts running](../Screenshots/shell_scripts.png).
