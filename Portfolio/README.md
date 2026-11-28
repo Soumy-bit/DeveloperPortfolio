@@ -5,4 +5,4 @@
 | Resume | [Soumy_Sundram_Resume.pdf](./Soumy_Sundram_Resume.pdf) | Added |
 | Learning roadmap | [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) | Added |
 | HackerRank Python (Basic) | [HackerRank_Python_Basic.pdf](./HackerRank_Python_Basic.pdf) | Added |
-| LinkedIn screenshot | | Pending |
+| LinkedIn screenshot | [linkedin.png](./linkedin.png) | Added |

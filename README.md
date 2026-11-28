@@ -13,8 +13,8 @@ Semester capstone: a beginner developer ecosystem portfolio covering four labs.
 | Q1 | [Linux/](./Linux/) | System information script, system profile, command outputs | Completed |
 | Q2 | [ShellScripts/](./ShellScripts/) | Three Bash scripts | Completed |
 | Q3 | [API/](./API/) | Python script, API response, Git log | Completed |
-| Q4 | [Portfolio/](./Portfolio/) | Resume, roadmap, certificate; LinkedIn screenshot pending | Partly added |
-| All | [Screenshots/](./Screenshots/) | Linux, shell script and API screenshots; GitHub profile pending | Partly added |
+| Q4 | [Portfolio/](./Portfolio/) | Resume, roadmap, certificate, LinkedIn screenshot | Completed |
+| All | [Screenshots/](./Screenshots/) | Linux, shell script, API and GitHub profile screenshots | Completed |
 
 ---
 
