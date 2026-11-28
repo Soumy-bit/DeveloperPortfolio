@@ -12,4 +12,6 @@ Run from the repository root (needs Python 3 and an internet connection; it rewr
 python3 API/fetch_users.py
 ```
 
+Status: **Completed**. [Screenshot of the script output](../Screenshots/api_script.png).
+
 Source: [cse103-lab-LAB3](https://github.com/Soumy-bit/cse103-lab-LAB3)
