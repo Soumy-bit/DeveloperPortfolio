@@ -29,7 +29,7 @@ Semester capstone: a beginner developer ecosystem portfolio covering four labs.
 
 | Repository | Description | Tech Stack |
 |------------|-------------|------------|
-| [developer-portfolio](https://github.com/Soumy-bit/developer-portfolio) | Capstone: lab evidence and portfolio | Markdown, HTML, CSS |
+| [DeveloperPortfolio](https://github.com/Soumy-bit/DeveloperPortfolio) | Capstone: lab evidence and portfolio | Markdown, HTML, CSS |
 | [cse103-lab-LAB3](https://github.com/Soumy-bit/cse103-lab-LAB3) | CSE103 lab: Git workflows and API practice | Git, Python |
 | [Medimate](https://github.com/Soumy-bit/Medimate) | Medicine management web app | Node.js, SQLite, JavaScript |
 | [PORTFOLIO](https://github.com/Soumy-bit/PORTFOLIO) | Personal portfolio page | HTML, Markdown |
