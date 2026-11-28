@@ -8,4 +8,4 @@ Status: **Completed**.
 - [x] [api_script.png](./api_script.png): output of `fetch_users.py`
 - [x] [github_profile.png](./github_profile.png): GitHub profile page
 
-The LinkedIn screenshot is in [Portfolio/linkedin.png](../Portfolio/linkedin.png).
+- [x] [linkedin_profile.png](./linkedin_profile.png): LinkedIn profile page

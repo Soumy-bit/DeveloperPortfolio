@@ -18,6 +18,17 @@ Semester capstone: a beginner developer ecosystem portfolio covering four labs.
 
 ---
 
+## Screenshots
+
+- [Linux script and first outputs](./Screenshots/linux_outputs.png)
+- [Remaining Linux command outputs](./Screenshots/linux_outputs2.png)
+- [Shell scripts running](./Screenshots/shell_scripts.png)
+- [API script output](./Screenshots/api_script.png)
+- [GitHub profile](./Screenshots/github_profile.png)
+- [LinkedIn profile](./Screenshots/linkedin_profile.png)
+
+---
+
 ## Profiles
 
 - GitHub: [github.com/Soumy-bit](https://github.com/Soumy-bit)
@@ -50,7 +61,7 @@ Git / GitHub [█████░░░░░] 50%
 
 ## Learning Roadmap
 
-See [LEARNING_ROADMAP.md](./Portfolio/LEARNING_ROADMAP.md) for my full 6-semester plan.
+See [learning_roadmap.md](./Portfolio/learning_roadmap.md) for my full 6-semester plan.
 
 ## Progress Tracker
 
