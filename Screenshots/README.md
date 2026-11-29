@@ -8,5 +8,6 @@ Status: **Completed**.
 - [x] [backup_demo.png](./backup_demo.png): success message from `backup.sh`
 - [x] [api_script.png](./api_script.png): output of `fetch_users.py`
 - [x] [github_profile.png](./github_profile.png): GitHub profile page
+- [x] [github_pinned.png](./github_pinned.png): DeveloperPortfolio pinned on the profile
 - [x] [linkedin_profile.png](./linkedin_profile.png): LinkedIn profile page
 - [x] [linkedin_projects.png](./linkedin_projects.png): DeveloperPortfolio listed under LinkedIn projects

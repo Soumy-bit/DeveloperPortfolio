@@ -26,6 +26,7 @@ Semester capstone: a beginner developer ecosystem portfolio covering four labs.
 - [Backup success message](./Screenshots/backup_demo.png)
 - [API script output](./Screenshots/api_script.png)
 - [GitHub profile](./Screenshots/github_profile.png)
+- [GitHub pinned repositories](./Screenshots/github_pinned.png)
 - [LinkedIn profile](./Screenshots/linkedin_profile.png)
 - [LinkedIn projects](./Screenshots/linkedin_projects.png)
 
