@@ -1,0 +1,21 @@
+==============================================
+Name: Soumy Sundram | Roll No: 2601730438
+Date: Sun Nov 29 09:32:28 UTC 2026
+==============================================
+
+--- CPU ---
+CPU(s):                                  20
+Model name:                              Intel(R) Core(TM) i5-14500HX
+Core(s) per socket:                      10
+
+--- Memory ---
+Total: 11Gi
+Used:  677Mi
+
+--- Top 3 Processes by CPU Usage ---
+    PID USER     %CPU %MEM COMMAND
+   4314 soumy13   0.0  0.0 head
+   4313 soumy13   0.0  0.0 sort
+   4312 soumy13   0.0  0.0 ps
+
+Report generated successfully.
