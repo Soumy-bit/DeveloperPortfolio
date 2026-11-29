@@ -2,7 +2,7 @@
 
 ## What is a REST API?
 
-A REST API lets programs exchange data over the web using HTTP. Each resource has its own URL, and a client uses methods such as GET or POST to read or send data. The server often replies in JSON.
+A REST API is a way for one program to ask another for data over the internet using HTTP. Each item, such as a user or a post, has its own URL, and a GET request to that URL fetches it. The server replies with a status code and usually sends the data as JSON.
 
 ## HTTP Status Codes
 
