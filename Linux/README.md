@@ -4,7 +4,7 @@
 |------|-------------|
 | [collect_system_info.sh](./collect_system_info.sh) | Saves the system profile and command outputs |
 | [system_profile.md](./system_profile.md) | Operating system, CPU, memory and disk details |
-| [command_outputs.txt](./command_outputs.txt) | Output of basic Linux commands |
+| [commands_output.txt](./commands_output.txt) | Output of basic Linux commands |
 
 Run from the repository root on a Linux or WSL terminal:
 

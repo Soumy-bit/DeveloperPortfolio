@@ -9,6 +9,7 @@
 | Primary storage size and type | WRITE FROM TASK MANAGER |
 | Operating system | Ubuntu 26.04.1 LTS |
 | Kernel version | 6.18.58.1-microsoft-standard-WSL2 |
+
 ## Binary Number Representation
 
 ### Decimal to Binary: 75
