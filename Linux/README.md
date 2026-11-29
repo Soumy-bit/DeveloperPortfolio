@@ -12,4 +12,4 @@ Run from the repository root on a Linux or WSL terminal:
 bash Linux/collect_system_info.sh
 ```
 
-Status: **Completed**. Run on Ubuntu (WSL2). Screenshots: [part 1](../Screenshots/linux_outputs.png), [part 2](../Screenshots/linux_outputs2.png).
+Status: **In progress**. Run on Ubuntu (WSL2). Screenshots: [part 1](../Screenshots/linux_outputs.png), [part 2](../Screenshots/linux_outputs2.png).

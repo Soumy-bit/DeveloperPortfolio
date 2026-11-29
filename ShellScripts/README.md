@@ -8,4 +8,4 @@
 
 Run the commands from the repository root.
 
-Status: **Completed**. [Screenshot of all three scripts running](../Screenshots/shell_scripts.png).
+Status: **In progress**. [Screenshot of all three scripts running](../Screenshots/shell_scripts.png).
