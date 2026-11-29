@@ -1,0 +1,62 @@
+total 108
+drwxr-x--- 14 soumy13 soumy13  4096 Nov 28 14:22 .
+drwxr-xr-x  3 root    root     4096 Oct 30 19:02 ..
+-rw-------  1 soumy13 soumy13 17043 Nov 28 15:22 .bash_history
+-rw-r--r--  1 soumy13 soumy13   220 Oct 30 19:02 .bash_logout
+-rw-r--r--  1 soumy13 soumy13  3771 Oct 30 19:02 .bashrc
+drwxr-x---  4 soumy13 soumy13  4096 Oct 30 19:03 .cache
+drwxr-x---  4 soumy13 soumy13  4096 Oct 31 10:15 .config
+-rw-r--r--  1 soumy13 soumy13    82 Nov 10 07:50 .gitconfig
+-rw-r--r--  1 soumy13 soumy13   311 Nov 25 08:21 .gitignore
+drwxr-xr-x  2 soumy13 soumy13  4096 Oct 30 19:03 .landscape
+-rw-------  1 soumy13 soumy13    20 Nov 10 13:12 .lesshst
+drwx------  3 soumy13 soumy13  4096 Oct 31 08:54 .local
+-rw-r--r--  1 soumy13 soumy13     0 Nov 29 06:34 .motd_shown
+-rw-r--r--  1 soumy13 soumy13   807 Oct 30 19:02 .profile
+drwxr-xr-x  8 soumy13 soumy13  4096 Nov 28 14:23 DeveloperPortfolio
+drwxr-xr-x  9 soumy13 soumy13  4096 Nov 28 13:14 DeveloperPortfolio_old
+drwxr-xr-x  7 soumy13 soumy13  4096 Oct 31 12:16 Downloads
+drwxr-xr-x  2 soumy13 soumy13  4096 Oct 31 11:59 cse103_backups
+drwxr-xr-x  5 soumy13 soumy13  4096 Nov 10 07:52 cse103_lab
+drwxr-xr-x  2 soumy13 soumy13  4096 Nov 28 12:28 demo
+drwxr-xr-x  3 soumy13 soumy13  4096 Nov 25 22:24 developer-portfolio
+-rw-r--r--  1 soumy13 soumy13     0 Oct 31 12:05 report.pdf
+-rw-r--r--  1 soumy13 soumy13   525 Oct 31 12:14 script5_organizer.sh
+drwx------  3 soumy13 soumy13  4096 Oct 31 12:34 snap
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24300 15432 ?        Ss   02:53   0:01 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  02:53   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   02:53   0:00 init-watcher
+root           7  0.0  0.0   3864  2464 hvc0     Sl+  02:53   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  66588 31268 ?        S<s  02:53   0:00 /usr/lib/systemd/systemd-journald
+systemd+      82  0.0  0.1  22432 14448 ?        Ss   02:53   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  35272 12588 ?        Ss   02:53   0:06 /usr/lib/systemd/systemd-udevd
+root         172  0.0  0.0 159348  1880 ?        Ssl  02:53   0:00 snapfuse /var/lib/snapd/snaps/core24_2124.snap /snap/core24/2124 -o ro,nodev,allow_other,suid
+root         178  0.0  0.0 159348  1824 ?        Ssl  02:53   0:00 snapfuse /var/lib/snapd/snaps/shellcheck_1848.snap /snap/shellcheck/1848 -o ro,nodev,allow_other,suid
+Filesystem      Size  Used Avail Use% Mounted on
+none            5.8G     0  5.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            5.8G  4.0K  5.8G   1% /mnt/wsl
+drivers         476G  159G  318G  34% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.8G  954G   1% /
+none            5.8G   48K  5.8G   1% /mnt/wslg
+none            5.8G     0  5.8G   0% /usr/lib/wsl/lib
+rootfs          5.8G  3.4M  5.8G   1% /init
+none            5.8G  868K  5.8G   1% /run
+none            5.8G     0  5.8G   0% /run/lock
+none            5.8G     0  5.8G   0% /run/shm
+none            5.8G   80K  5.8G   1% /mnt/wslg/versions.txt
+none            5.8G   80K  5.8G   1% /mnt/wslg/doc
+C:\             476G  159G  318G  34% /mnt/c
+tmpfs           5.8G     0  5.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+snapfuse         67M   67M     0 100% /snap/core24/2124
+snapfuse        5.9M  5.9M     0 100% /snap/shellcheck/1848
+snapfuse         45M   45M     0 100% /snap/snapd/28254
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           1.2G   12K  1.2G   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:            11Gi       671Mi        10Gi       4.5Mi       441Mi        10Gi
+Swap:          3.0Gi          0B       3.0Gi
