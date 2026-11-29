@@ -6,7 +6,7 @@
 | Number of cores | 10 cores, 20 logical processors (as reported in WSL) |
 | Total RAM | 11Gi |
 | Available RAM | 10Gi |
-| Primary storage size and type | WRITE FROM TASK MANAGER |
+| Primary storage size and type | 512 GB SSD (477 GB as reported by Windows) |
 | Operating system | Ubuntu 26.04.1 LTS |
 | Kernel version | 6.18.58.1-microsoft-standard-WSL2 |
 
