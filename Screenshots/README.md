@@ -1,6 +1,6 @@
 # Screenshots
 
-Status: **In progress**.
+Status: **Completed**.
 
 - [x] [linux_outputs.png](./linux_outputs.png): running the Linux script
 - [x] [linux_outputs2.png](./linux_outputs2.png): remaining command outputs
@@ -8,5 +8,4 @@ Status: **In progress**.
 - [x] [backup_demo.png](./backup_demo.png): success message from `backup.sh`
 - [x] [api_script.png](./api_script.png): output of `fetch_users.py`
 - [x] [github_profile.png](./github_profile.png): GitHub profile page
-
 - [x] [linkedin_profile.png](./linkedin_profile.png): LinkedIn profile page
