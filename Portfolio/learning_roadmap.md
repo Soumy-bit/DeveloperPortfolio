@@ -31,13 +31,15 @@
 ### Semester 1 (Current) — Foundations
 * **University Subjects:** Programming for Problem Solving (Python), Engineering Mathematics-I, Computer Fundamentals & Linux Lab (`CSE103`), Digital Electronics.
 * **Core Skills:** Python syntax & functions, Linux CLI navigation, Git version control, binary/hexadecimal number systems.
+* **Tools Used:** Ubuntu (WSL2) terminal, Bash, Git, GitHub, curl, jq.
 * **Projects:** `CSE103` Lab Portfolio Repository, GitHub Profile README.
-* **Certifications:** HackerRank Python (Basic) — attempt before Semester 2 begins.
+* **Capstone Milestone:** [DeveloperPortfolio](https://github.com/Soumy-bit/DeveloperPortfolio), covering Linux, shell scripting, APIs and a portfolio website.
+* **Certifications:** HackerRank Python (Basic) — earned on 26 November 2026.
 * **Platforms & Habits:** HackerRank (30+ problems), freeCodeCamp intro labs; 3 hours/week of self-study beyond lab hours.
 
 ### Semester 2 — Core Computer Science
 * **University Subjects:** Data Structures, Object-Oriented Programming (C++/Python), Engineering Mathematics-II, Discrete Mathematics.
-* **Core Skills:** Arrays, linked lists, stacks, queues, trees; Python OOP (classes, inheritance, file I/O) and C++ STL basics.
+* **Core Skills:** Arrays, linked lists, stacks, queues, trees; Python OOP (classes, inheritance, file I/O) and C++ STL basics; database basics (tables, keys, simple SQL queries) and web basics (HTML, CSS, JavaScript).
 * **Projects:** **DSA Implementation Repository** — build at least 5 core data structures from scratch in Python/C++ with time-complexity documentation.
 * **Certifications:** NPTEL *Programming, Data Structures and Algorithms using Python*.
 * **Platforms:** LeetCode Easy (50 problems target), GeeksforGeeks DSA track.
@@ -76,7 +78,7 @@
 
 ## 4. Key Milestones Timeline
 
-* **End of Sem 1:** GitHub profile live, HackerRank Python (Basic) certified, `CSE103` lab repo published.
+* **End of Sem 1:** GitHub profile live, HackerRank Python (Basic) certified, `CSE103` lab repo published, DeveloperPortfolio capstone completed.
 * **End of Sem 2:** 50 LeetCode Easy problems solved, custom DSA repository completed, confident in OOP.
 * **End of Sem 3:** Strong command of SQL & JS, SQL certification earned, Python + MySQL project live.
 * **End of Sem 4:** **KRMU Campus Event Hub** deployed, AWS Cloud badge earned, summer internship applications submitted.
