@@ -1,6 +1,6 @@
 # Screenshots
 
-Status: **Completed**.
+Status: **In progress**.
 
 - [x] [linux_outputs.png](./linux_outputs.png): running the Linux script
 - [x] [linux_outputs2.png](./linux_outputs2.png): remaining command outputs
